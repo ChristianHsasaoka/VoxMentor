@@ -45,32 +45,35 @@ git clone LINK-DO-REPOSITORIO
 ```bash
 cd backend
 ```
-
-3. Ative o ambiente virtual:
+3.
+```bash
+python -m venv venv
+```
+4. Ative o ambiente virtual:
 
 ```bash
 venv\Scripts\activate
 ```
 
-4. Instale as dependências do projeto:
+5. Instale as dependências do projeto:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-5. Depois, rode:
+6. Depois, rode:
 
 ```bash
 uvicorn app.main:app --reload
 ```
 
-6. Caso o comando "uvicorn" não seja reconhecido, rode:
+7. Caso o comando "uvicorn" não seja reconhecido, rode:
 
 ```bash
 python -m uvicorn app.main:app --reload
 ```
 
-7. O Backend precisa estar ligado para o projeto funcionar!
+8. O Backend precisa estar ligado para o projeto funcionar!
 
 ### 4. Ativar o frontend
 
